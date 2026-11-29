@@ -8,17 +8,7 @@
 </code>
 </pre>
 
-<hr>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=dipanshuambilkar03" width="170" alt="Profile Views">
-  &nbsp;&nbsp;
-  <a href="https://leetcode.com/u/dipanshu0312/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode Profile">
-  </a>
-</div>
-
-<br>
+<br/>
 
 <img align="right" alt="Developer GIF" width="300" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdHpkOG9ubGQzNXAzN3V1N3R5cWVtMjhveGFxYjJ1YjZoZ2sxYXpwMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/Ll22OhMLAlVDb8UQWe/giphy.webp">
 
