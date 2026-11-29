@@ -1,32 +1,33 @@
-<h1 align="center">Dipanshu Ambilkar</h1>
-
-<p align="center"><b>Full-Stack Developer · AI &amp; IoT Builder</b></p>
-
-<p align="center">
-  I build AI-powered products and the backends that keep them running.
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/dipanshuambilkar" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/dipanshuAmbilkar03/" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://leetcode.com/u/dipanshu0312/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode">
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=dipanshuambilkar03&style=flat-square&color=1f6feb" alt="Profile Views">
-</p>
+<pre>
+<code>
+    ____ ___ ____   _    _   _  ___  _   _ _   _      _    __  __ ____ ___ _    __  __    _    ____ 
+   |  _ \_ _|  _ \ / \  | \ | / ___|| | | | | | |    / \  |  \/  | __ )_ _| |   | |/ /   / \  |  _ \
+   | | | | || |_) / _ \ |  \| \___ \| |_| | | | |   / _ \ | |\/| |  _ \| || |   | ' /   / _ \ | |_) |
+   | |_| | ||  __/ ___ \| |\  |___) |  _  | |_| |  / ___ \| |  | | |_) | || |___| . \  / ___ \|  _ <
+   |____/___|_| /_/   \_\_| \_|____/|_| |_|\___/  /_/   \_\_|  |_|____/___|_____|_|\_\/_/   \_\_| \_\
+</code>
+</pre>
 
 <hr>
 
-### About Me
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=dipanshuambilkar03" width="170" alt="Profile Views">
+  &nbsp;&nbsp;
+  <a href="https://leetcode.com/u/dipanshu0312/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode Profile">
+  </a>
+</div>
 
-- **Currently** — Integrating **Gemini & OpenAI APIs** into production AI assistants
-- **Role** — Full-Stack Developer, Frontend Deployment Engineer & Project Lead at **Metio Labs**
-- **Highlights** — IEEE PuneCon 2025 & ICRTAIDS 2025 presenter · built the award-winning **DWLR** water-monitoring system
-- **Focus** — Java, JavaScript, Python, MERN, Spring Boot & Machine Learning
+<br>
+
+<img align="right" alt="Developer GIF" width="300" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdHpkOG9ubGQzNXAzN3V1N3R5cWVtMjhveGFxYjJ1YjZoZ2sxYXpwMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/Ll22OhMLAlVDb8UQWe/giphy.webp">
+
+- Currently scaling **Production-Grade AI Assistants**, integrating **Gemini & OpenAI API**, and building resilient backends.
+- Full-Stack Developer, Frontend Deployment Engineer, & Project Lead at **Metio Labs**.
+- Led 2 RFID-driven IoT squads, built the award-winning **DWLR Ground Water Monitoring System** (2nd prize), and presented research at **IEEE PuneCon 2025** and **ICRTAIDS 2025**.
+- Passionate about **Java, JavaScript, Python, MERN Stack, Spring Boot, and Machine Learning (Scikit-Learn, Pandas, NumPy)**.
+
+<br clear="right">
 
 <hr>
 
